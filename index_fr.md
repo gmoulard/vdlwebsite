@@ -78,7 +78,7 @@ La maison est exposée plein sud ce qui est très agréable en été comme en hi
 - Terrasses (40m2 et 20m2)
 - Four à pizzas
 - Barbecue à gaz Weber
-- Terrain de pétanque
+- Pétanque
 - Table de ping-pong
 
 #### Enfant
@@ -91,7 +91,7 @@ Parking privé couvert pour 4 voitures.
 
 Chaque chambre est équipée d'un ventilateur télécommandé. 
 
-Le Wifi est disponible avec une connexion  fibre.
+Le Wifi est disponible avec une connexion fibre.
 
 #### Accès 
 
