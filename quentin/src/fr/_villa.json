@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "@id": "https://villadesluquettes.com/#villa",
+  "name": "Villa des Luquettes",
+  "description": "Maison de vacances familiale de 220 m² avec piscine à La Cadière-d'Azur (Var) : 7 chambres, 14 couchages, jardin méditerranéen, à 10 minutes des plages de Bandol, Saint-Cyr-sur-Mer et des Lecques.",
+  "url": "https://villadesluquettes.com/",
+  "image": [
+    "https://villadesluquettes.com/img/piscine-1800.webp",
+    "https://villadesluquettes.com/img/salon-1800.webp",
+    "https://villadesluquettes.com/img/terrasse-40m2-1800.webp",
+    "https://villadesluquettes.com/img/chambre-5-1800.webp",
+    "https://villadesluquettes.com/img/cuisine-1800.webp"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Chemin des Luquettes",
+    "addressLocality": "La Cadière-d'Azur",
+    "postalCode": "83740",
+    "addressRegion": "Provence-Alpes-Côte d'Azur",
+    "addressCountry": "FR"
+  },
+  "containsPlace": {
+    "@type": "Accommodation",
+    "additionalType": "EntirePlace",
+    "occupancy": { "@type": "QuantitativeValue", "maxValue": 14 },
+    "numberOfBedrooms": 7,
+    "numberOfBathroomsTotal": 3,
+    "floorSize": { "@type": "QuantitativeValue", "value": 220, "unitCode": "MTK" },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Piscine privée sécurisée 8 x 4 m", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wifi fibre", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Parking privé 4 voitures", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barbecue et four à pizza", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Équipement bébé", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Lave-linge", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Jardin", "value": true }
+    ]
+  },
+  "sameAs": [
+    "https://www.leboncoin.fr/locations_gites/2278518995.htm",
+    "https://airbnb.com/h/villadesluquettes"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "aide": "Dates à bloquer qui ne sont PAS sur Airbnb (le plus simple reste de les bloquer dans Airbnb). Format : AAAA-MM-JJ. depart = jour du départ (reste libre pour une arrivée). Exemple : {\"arrivee\": \"2027-07-03\", \"depart\": \"2027-07-10\"}",
+  "dates": []
+}

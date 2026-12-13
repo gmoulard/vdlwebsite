@@ -1,0 +1,8 @@
+Déposez ici vos photos (jpg, png ou webp), de préférence 1800 pixels de large ou plus.
+
+- Remplacer une photo du site : donnez-lui le même nom que l'ancienne (la liste est dans le fichier LISEZMOI.md, à la racine).
+  Exemple : chambre-1.jpg remplace la photo de la chambre 1.
+- Ajouter une photo à la galerie : donnez-lui un nom qui la décrit, en minuscules avec des tirets.
+  Exemple : terrasse-au-soleil.jpg devient « Terrasse au soleil » dans la galerie.
+
+Le site se met à jour tout seul en 2 à 3 minutes (onglet Actions › « Mise à jour du site »).

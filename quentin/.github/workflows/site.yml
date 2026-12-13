@@ -1,0 +1,42 @@
+name: Mise à jour du site
+
+# Se lance tout seul quand vous modifiez un texte (dossier src/) ou déposez une photo (dossier photos/).
+on:
+  push:
+    paths:
+      - "src/**"
+      - "photos/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: depot
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow
+      - name: Préparer les photos déposées
+        run: python scripts/photos.py
+      - name: Générer les pages
+        run: python src/build.py
+      - name: Publier si changement
+        run: |
+          git add -A img *.html en sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git config user.name "site-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Site : pages et photos régénérées"
+            git pull --rebase
+            git push
+          fi

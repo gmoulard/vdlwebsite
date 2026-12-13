@@ -1,0 +1,80 @@
+<!--meta
+title: Villa Sleeps 14 with Pool near Bandol, Provence – Les Luquettes
+description: 220 m² family villa: 7 bedrooms, sleeps 14, fenced pool and olive garden, 10 minutes from Bandol's beaches. Ideal for several families.
+path: /index_en
+alt: /
+file: index_en.html
+jsonld: villa
+priority: 1.0
+preload: <link rel="preload" as="image" href="/img/terrasse-40m2-1800.webp" imagesrcset="/img/terrasse-40m2-1000.webp 1000w, /img/terrasse-40m2-1800.webp 1800w" imagesizes="(min-width: 900px) 56vw, 100vw">
+-->
+<section class="hero" id="top">
+  <div class="hero-grid">
+  <div class="hero-content">
+    <p class="eyebrow">La Cadière-d'Azur · Provence · between Cassis, Bandol and Le Castellet</p>
+    <h1>A large family home in Provence, <em>for 14&nbsp;guests</em></h1>
+    <p class="hero-sub">A 220&nbsp;m² villa with a pool, 7&nbsp;bedrooms and an olive garden, 10&nbsp;minutes from the beaches, comfortably equipped for shared moments together.</p>
+    <p class="hero-addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z M12 12.2a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Chemin des Luquettes, La Cadière-d'Azur</p>
+    <div class="hero-cta">
+      <a class="btn" href="#book">Book direct</a>
+      <a class="btn btn-outline" href="#availability">Check availability</a>
+    </div>
+  </div>
+  <figure class="hero-media">
+    {{img:terrasse-40m2|Large 40 m² terrace with a table for 14, pizza oven and garden at Villa des Luquettes|(min-width: 900px) 56vw, 100vw|class="hero-img" fetchpriority="high" loading="eager"}}
+    <figure class="hero-inset">{{img:villa-jardin-piscine|The villa, its garden and the pool seen from the top of the grounds|260px}}</figure>
+  </figure>
+  </div>
+  <ul class="facts" aria-label="The villa at a glance">
+    <li><strong>220&nbsp;m²</strong><span>living space</span></li>
+    <li><strong>7</strong><span>bedrooms</span></li>
+    <li><strong>14</strong><span>beds</span></li>
+    <li><strong>8&nbsp;×&nbsp;4&nbsp;m</strong><span>fenced pool</span></li>
+    <li><strong>10&nbsp;min</strong><span>to the beaches</span></li>
+  </ul>
+</section>
+
+<section class="section home-intro">
+  <div class="wrap">
+    <div class="home-lead reveal">
+      <p class="eyebrow">The house</p>
+      <h2>Room for several families, peace and quiet for everyone</h2>
+      <p class="lead">South-facing, the villa looks out over the Provençal countryside towards the hilltop village of La Cadière-d'Azur. Everyone has their own bedroom, the children have the garden and the pool, and the grown-ups meet on the terrace.</p>
+      <p class="calm-inline"><strong>A quiet family home:</strong> no parties or events (weddings, birthdays, hen or stag parties).</p>
+    </div>
+    <div class="tiles">
+      <a class="tile reveal" href="/en/house">{{img:chambre-5|Bedroom 5 upstairs, 26 m² with three bay windows|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>The house &amp; bedrooms</strong><span>7 bedrooms, 3 bathrooms, floor plan</span></span></a>
+      <a class="tile reveal" href="/en/outdoors">{{img:piscine|The villa's pool with red sun loungers in the olive garden|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>Pool &amp; garden</strong><span>Terraces, olive grove, fruit garden</span></span></a>
+      <a class="tile reveal" href="/en/area">{{img:coucher-soleil-campagne|Sunset over the Provençal countryside from the villa|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>The area</strong><span>Beaches, calanques, vineyards</span></span></a>
+      <a class="tile reveal" href="/en/photos">{{img:salon|41 m² living room with fireplace and large sofas|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>All the photos</strong><span>{{count}} photos of the villa</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section dispo" id="availability">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Availability</p><h2>Are your dates free?</h2></div>
+      <p class="muted">Calendar automatically synchronised with Airbnb and Leboncoin. Crossed-out dates are unavailable.</p>
+    </div>
+    <div class="cal-card">
+      <div class="cal-top">
+        <button class="cal-nav" id="cal-prev" aria-label="Previous months">‹</button>
+        <div class="cal-legend"><span><i class="lg-free"></i>Available</span><span><i class="lg-busy"></i>Unavailable</span></div>
+        <button class="cal-nav" id="cal-next" aria-label="Next months">›</button>
+      </div>
+      <div class="cal-months" id="cal" aria-live="polite"><p class="cal-loading">Loading availability…</p></div>
+      <p class="cal-note" id="cal-note"></p>
+    </div>
+    <div class="book" id="book">
+      <div>
+        <p class="eyebrow light">Book direct</p>
+        <h3>Book directly with Guillaume and Valérie</h3>
+        <p>Are your dates free? Call or email us: we answer your questions about the house, the bedrooms and your arrival ourselves.</p>
+        <p class="book-alt">Prefer a platform? <a href="https://airbnb.com/h/villadesluquettes" target="_blank" rel="noopener">Our Airbnb listing</a> · <a href="https://www.leboncoin.fr/locations_gites/2278518995.htm" target="_blank" rel="noopener">Our Leboncoin listing</a></p>
+      </div>
+      {{contact:light}}
+    </div>
+    {{kikou}}
+  </div>
+</section>

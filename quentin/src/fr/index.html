@@ -1,0 +1,80 @@
+<!--meta
+title: Villa 14 personnes avec piscine près de Bandol – Les Luquettes
+description: Maison familiale de 220 m² : 7 chambres, 14 couchages, piscine sécurisée et jardin d'oliviers, à 10 min des plages de Bandol. Idéale pour plusieurs familles.
+path: /
+alt: /index_en
+file: index.html
+jsonld: villa
+priority: 1.0
+preload: <link rel="preload" as="image" href="/img/terrasse-40m2-1800.webp" imagesrcset="/img/terrasse-40m2-1000.webp 1000w, /img/terrasse-40m2-1800.webp 1800w" imagesizes="(min-width: 900px) 56vw, 100vw">
+-->
+<section class="hero" id="top">
+  <div class="hero-grid">
+  <div class="hero-content">
+    <p class="eyebrow">La Cadière-d'Azur · Var · entre Cassis, Bandol et Le Castellet</p>
+    <h1>Une grande maison de famille en Provence, <em>pour 14&nbsp;personnes</em></h1>
+    <p class="hero-sub">Villa de 220&nbsp;m² avec piscine, 7&nbsp;chambres et un jardin d'oliviers, à 10&nbsp;minutes des plages, confortablement équipée pour des moments de convivialité partagés.</p>
+    <p class="hero-addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z M12 12.2a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Chemin des Luquettes, La Cadière-d'Azur</p>
+    <div class="hero-cta">
+      <a class="btn" href="#reserver">Réserver en direct</a>
+      <a class="btn btn-outline" href="#disponibilites">Voir les disponibilités</a>
+    </div>
+  </div>
+  <figure class="hero-media">
+    {{img:terrasse-40m2|Grande terrasse de 40 m² avec table pour 14, four à pizza et jardin de la Villa des Luquettes|(min-width: 900px) 56vw, 100vw|class="hero-img" fetchpriority="high" loading="eager"}}
+    <figure class="hero-inset">{{img:villa-jardin-piscine|La villa, son jardin et la piscine vus depuis le haut du terrain|260px}}</figure>
+  </figure>
+  </div>
+  <ul class="facts" aria-label="La villa en chiffres">
+    <li><strong>220&nbsp;m²</strong><span>habitables</span></li>
+    <li><strong>7</strong><span>chambres</span></li>
+    <li><strong>14</strong><span>couchages</span></li>
+    <li><strong>8&nbsp;×&nbsp;4&nbsp;m</strong><span>piscine sécurisée</span></li>
+    <li><strong>10&nbsp;min</strong><span>des plages</span></li>
+  </ul>
+</section>
+
+<section class="section home-intro">
+  <div class="wrap">
+    <div class="home-lead reveal">
+      <p class="eyebrow">La maison</p>
+      <h2>De la place pour plusieurs familles, du calme pour tout le monde</h2>
+      <p class="lead">Exposée plein sud, la villa domine la campagne provençale face au village perché de La Cadière-d'Azur. Chacun a sa chambre, les enfants ont le jardin et la piscine, les grands se retrouvent sur la terrasse.</p>
+      <p class="calm-inline"><strong>Une maison de famille, au calme&nbsp;:</strong> pas de fêtes ni d'événements (mariages, anniversaires, EVJF/EVG).</p>
+    </div>
+    <div class="tiles">
+      <a class="tile reveal" href="/la-maison">{{img:chambre-5|Chambre 5 à l'étage, 26 m² avec trois fenêtres en bow-window|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>La maison &amp; les chambres</strong><span>7 chambres, 3 salles d'eau, le plan</span></span></a>
+      <a class="tile reveal" href="/exterieurs">{{img:piscine|Piscine de la villa avec transats rouges, au milieu du jardin d'oliviers|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>Piscine &amp; jardin</strong><span>Terrasses, oliveraie, jardin gourmand</span></span></a>
+      <a class="tile reveal" href="/la-region">{{img:coucher-soleil-campagne|Coucher de soleil sur la campagne provençale depuis la villa|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>La région</strong><span>Plages, calanques, vignobles</span></span></a>
+      <a class="tile reveal" href="/photos">{{img:salon|Salon de 41 m² avec cheminée et grands canapés|(min-width: 900px) 25vw, 50vw}}<span class="tile-txt"><strong>Toutes les photos</strong><span>{{count}} photos de la villa</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section dispo" id="disponibilites">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Disponibilités</p><h2>Vos dates sont-elles libres ?</h2></div>
+      <p class="muted">Calendrier synchronisé automatiquement avec Airbnb et Leboncoin. Les dates barrées sont indisponibles.</p>
+    </div>
+    <div class="cal-card">
+      <div class="cal-top">
+        <button class="cal-nav" id="cal-prev" aria-label="Mois précédents">‹</button>
+        <div class="cal-legend"><span><i class="lg-free"></i>Libre</span><span><i class="lg-busy"></i>Indisponible</span></div>
+        <button class="cal-nav" id="cal-next" aria-label="Mois suivants">›</button>
+      </div>
+      <div class="cal-months" id="cal" aria-live="polite"><p class="cal-loading">Chargement des disponibilités…</p></div>
+      <p class="cal-note" id="cal-note"></p>
+    </div>
+    <div class="book" id="reserver">
+      <div>
+        <p class="eyebrow light">Réservation directe</p>
+        <h3>Réservez en direct avec Guillaume et Valérie</h3>
+        <p>Vos dates sont libres ? Appelez-nous ou écrivez-nous : nous répondons nous-mêmes à vos questions sur la maison, les chambres et votre arrivée.</p>
+        <p class="book-alt">Vous préférez une plateforme ? <a href="https://www.leboncoin.fr/locations_gites/2278518995.htm" target="_blank" rel="noopener">Notre annonce Leboncoin</a> · <a href="https://airbnb.com/h/villadesluquettes" target="_blank" rel="noopener">Notre annonce Airbnb</a></p>
+      </div>
+      {{contact:light}}
+    </div>
+    {{kikou}}
+  </div>
+</section>

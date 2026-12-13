@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "@id": "https://villadesluquettes.com/#villa",
+  "name": "Villa des Luquettes",
+  "description": "220 m² family holiday villa with private pool in La Cadière-d'Azur (Var, Provence): 7 bedrooms, sleeps 14, Mediterranean garden, 10 minutes from the beaches of Bandol, Saint-Cyr-sur-Mer and Les Lecques.",
+  "url": "https://villadesluquettes.com/index_en",
+  "inLanguage": "en",
+  "image": [
+    "https://villadesluquettes.com/img/piscine-1800.webp",
+    "https://villadesluquettes.com/img/salon-1800.webp",
+    "https://villadesluquettes.com/img/terrasse-40m2-1800.webp",
+    "https://villadesluquettes.com/img/chambre-5-1800.webp",
+    "https://villadesluquettes.com/img/cuisine-1800.webp"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Chemin des Luquettes",
+    "addressLocality": "La Cadière-d'Azur",
+    "postalCode": "83740",
+    "addressRegion": "Provence-Alpes-Côte d'Azur",
+    "addressCountry": "FR"
+  },
+  "containsPlace": {
+    "@type": "Accommodation",
+    "additionalType": "EntirePlace",
+    "occupancy": { "@type": "QuantitativeValue", "maxValue": 14 },
+    "numberOfBedrooms": 7,
+    "numberOfBathroomsTotal": 3,
+    "floorSize": { "@type": "QuantitativeValue", "value": 220, "unitCode": "MTK" },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Private fenced pool 8 x 4 m", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Fibre Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Private parking for 4 cars", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barbecue and pizza oven", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Baby equipment", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Washing machine", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Garden", "value": true }
+    ]
+  },
+  "sameAs": [
+    "https://www.leboncoin.fr/locations_gites/2278518995.htm",
+    "https://airbnb.com/h/villadesluquettes"
+  ]
+}
